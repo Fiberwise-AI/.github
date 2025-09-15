@@ -212,8 +212,9 @@ A sophisticated chat application that demonstrates the power of Fiberwise's agen
 - **Markdown Support** - Rich text formatting for responses
 
 **Demo Video:**
+```markdown
 ![Activation Chat Demo](../images/web/activation_chat_demo.mp4)
-
+```
 
 **Technical Highlights:**
 - Uses agent activations instead of traditional database tables
