@@ -227,7 +227,7 @@ A sophisticated chat application that demonstrates the power of Fiberwise's agen
 ### 💬 Multi-Agent Chat
 **Advanced chat with multiple AI agents and collaborative workflows**
 
-![Multi Agent Chat](.\images\screenshots\multi_agent_chat_screenshot.png)
+![Multi Agent Chat](..\images\screenshots\multi_agent_chat_screenshot.png)
 
 An enhanced version of the chat app that showcases complex multi-agent interactions and collaborative AI workflows.
 
@@ -239,10 +239,9 @@ An enhanced version of the chat app that showcases complex multi-agent interacti
 - **Collaborative Analysis** - Multiple agents analyze the same content
 
 **Demo Video:**
-```markdown
 ![Multi Agent Chat Demo](../images/web/multi_agent_chat.mp4)
-```
 
+![Multi Agent Chat Demo](../images/web/multi_agent_chat_data.mp4)
 **Use Cases:**
 - Research assistance with specialized agents
 - Content analysis with multiple perspectives
@@ -252,7 +251,7 @@ An enhanced version of the chat app that showcases complex multi-agent interacti
 
 ### 💾 Data Save Test App
 **Professional data saving functionality testing with real-time updates**
-![Data Test App](.\images\screenshots\data_test_app_screenshot.png)
+![Data Test App](..\images\screenshots\data_test_app_screenshot.png)
 A comprehensive application for testing FiberWise data saving capabilities with modern UI, real-time updates, and comprehensive error handling.
 
 **Features:**
@@ -319,7 +318,7 @@ A comprehensive email management application that integrates Gmail, Outlook, and
 ### 🔧 Pipeline Test App
 **Simple demonstration of multi-step pipeline execution**
 
-![Pipeline Test](.\images\screenshots\pipeline_test_app_screenshot.png)
+![Pipeline Test](..\images\screenshots\pipeline_test_app_screenshot.png)
 
 A straightforward app that demonstrates Fiberwise's pipeline system with a basic two-step workflow.
 
@@ -348,7 +347,7 @@ A straightforward app that demonstrates Fiberwise's pipeline system with a basic
 ### 📖 Wiki Test App
 **Mixed isolation demonstration with public content and user tracking**
 
-![Wiki Test](.\images\screenshots\wiki_test_app_screenshot.png)
+![Wiki Test](..\images\screenshots\wiki_test_app_screenshot.png)
 
 A wiki application that demonstrates "mixed isolation" - public content that all users can see and edit, with full user attribution for all changes.
 
